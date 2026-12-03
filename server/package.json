@@ -14,7 +14,7 @@
     "model:scripted": "node --disable-warning=ExperimentalWarning --import tsx eval/scriptedModel.ts"
   },
   "dependencies": {
-    "@fastify/multipart": "^10.1.8",
+    "@fastify/multipart": "^10.1.9",
     "@fastify/static": "^10.1.10",
     "@fastify/websocket": "^11.3.7",
     "@modelcontextprotocol/sdk": "^1.32.2",
@@ -22,11 +22,11 @@
     "esbuild": "^0.28.2",
     "fastify": "^5.12.8",
     "tsx": "^4.23.15",
-    "unpdf": "^2.1.0",
+    "unpdf": "^2.2.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
     "typescript": "~5.9.3",
     "vitest": "^2.1.9"
